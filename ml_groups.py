@@ -15,3 +15,4 @@ for round_number in range(1, 5):
     centres = [round(sum(group) / len(group), 1) for group in groups]
 
     print("Round", round_number, groups, "centres:", centres)
+    
